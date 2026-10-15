@@ -20,3 +20,6 @@ Potential advanced features:
 - In-app purchases such as boosts which increase your point multiply for a certain period of time
 - App works in background (autoclicker)
 - Notifications if player has not played after a certain period of time
+
+<img width="822" height="1162" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/07351d9f-347f-45ef-b023-3dc9e7f9de66" />
+
