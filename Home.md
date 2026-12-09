@@ -2,9 +2,11 @@ Welcome to the Mobile-Game-Development wiki!
 
 Plan:
 
-Concept: Incremental clicker game
+Name: Memory Mage
 
-Core gameplay loop: players tap to earn points which can then be used to by upgrades which will earn the more points
+Concept: Rogue-like, dungeon crawler, matching game
+
+Core gameplay loop: players flip over 2 cards at a time, if the cards match then the player casts the spell on the cards to deal damage to the enemy.
 
 Intended audience: teen
 
@@ -12,14 +14,15 @@ Intended orientation: portrait
 
 Target platform: android
 
-You play as a cult leader reading an ancient tome. Tapping grants you insight which can be used to recruit followers who work as auto clickers, summon demons and buy new tomes.
-Certain demons can only be summoned after gaining enough insight with a specific tome
-Summoning certain demons costs resources other than insight such as some of the followers you have recruited
+You play as a mage who casts spells using the spell cards. Must pick 2 matching cards in order to cast a spell.
+Enemies spawn one at a time and attack based on how many turns player has used.
+Every 2 cards selected counts as 1 turn.
+Players score is calculated based on total number of turns, their total number of matches and the amount of enemies defeated.
+Game is infinite and only ends once player dies.
+Player's goal is to get as high a score as possible before they die.
 
 Potential advanced features:
-- In-app purchases such as boosts which increase your point multiply for a certain period of time
-- App works in background (autoclicker)
-- Notifications if player has not played after a certain period of time
+- Ads that players can watch after they die in order to respawn and get a second chance
+- A leaderboard to compare different players high score
 
-<img width="822" height="1162" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/07351d9f-347f-45ef-b023-3dc9e7f9de66" />
-
+<img width="832" height="1201" alt="Untitled" src="https://github.com/user-attachments/assets/a9bf54c5-07ad-48ce-98e8-765cb0d64062" />
